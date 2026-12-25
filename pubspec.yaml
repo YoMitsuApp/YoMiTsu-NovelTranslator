@@ -1,0 +1,13 @@
+name: yomitsu_novel_translator
+description: "HTML-preserving novel translation SDK with PUA glossary shielding, free Google Translate lane, and optional LLM lane. Inspired by lncrawl/translator."
+version: 1.0.0
+homepage: https://github.com/YoMitsuApp/YoMiTsu-NovelTranslator
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.25.0
