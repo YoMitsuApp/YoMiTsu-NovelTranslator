@@ -26,6 +26,9 @@ Translates serialized web-novel chapters while preserving HTML structure, biling
 ## Features
 
 - Free keyless Google Translate lane (zero API keys required) + optional BYO-key Gemini / OpenAI-compatible lanes
+- Pure-Kotlin JVM SDK in [`kotlin/`](kotlin/) (`io.github.yomitsuapp:yomitsu-translate:1.0.0`) with zero-config failover: Google `translate_a/single?client=gtx` → Google `clients5` → MyMemory → optional Lingva / SimplyTranslate mirrors → optional offline ML Kit fallback
+- Script/language auto-detection for Chrome-style top auto-translation banners across catalogs, series details, chapter lists, and readers
+- HTML-preserving paragraph batch translation (`translateBatch` / `translateHtml`)
 - BMP Private Use Area glossary shielding (longest-term-first matching)
 - HTML tag marker preservation (`[[TAG_N]]`) &amp; bilingual `TranslatedParagraph` output
 
